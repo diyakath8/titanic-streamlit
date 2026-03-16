@@ -57,7 +57,8 @@ This project is licensed under the MIT License.
 ---
 
 ## 📬 Contact
+**Diya Kathuria**  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/diyakathuria/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black)](https://github.com/diyakath8)
 
 
-
-Let me know if you'd like to add badges, screenshots, or a demo video link!
